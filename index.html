@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plastic Growth</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="stage" aria-label="Plastic Growth interactive canvas artwork">
+      <canvas id="artCanvas"></canvas>
+
+      <header class="title-panel">
+        <p class="kicker">Anthropocene Study</p>
+        <h1>Plastic Growth</h1>
+      </header>
+
+      <nav class="controls" aria-label="Artwork controls">
+        <button id="pauseButton" type="button" aria-label="Pause">
+          <span aria-hidden="true" class="pause-icon"></span>
+        </button>
+        <button id="resetButton" type="button" aria-label="Restart">
+          <span aria-hidden="true" class="reset-icon"></span>
+        </button>
+      </nav>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
